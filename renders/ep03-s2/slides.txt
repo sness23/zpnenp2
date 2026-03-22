@@ -1,0 +1,9 @@
+file '/home/sness/github/sness23/zpnenp2/renders/ep03-s2/slide_00.png'
+duration 3.75
+file '/home/sness/github/sness23/zpnenp2/renders/ep03-s2/slide_01.png'
+duration 3.75
+file '/home/sness/github/sness23/zpnenp2/renders/ep03-s2/slide_02.png'
+duration 3.75
+file '/home/sness/github/sness23/zpnenp2/renders/ep03-s2/slide_03.png'
+duration 3.75
+file '/home/sness/github/sness23/zpnenp2/renders/ep03-s2/slide_03.png'

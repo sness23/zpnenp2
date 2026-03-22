@@ -1,0 +1,1 @@
+Erdos and Szemeredi proved something stunning. Either the sumset grows, or the product set grows. You cannot have both stay small. The adversary constructing hard instances is trapped.

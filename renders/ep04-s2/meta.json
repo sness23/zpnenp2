@@ -1,0 +1,9 @@
+{
+  "episode": 4,
+  "short": 2,
+  "title": "Inverse Davenport",
+  "voiceover": "The inverse Davenport theorem: a maximal zero-sum free sequence must be all copies of a single generator. Incredibly rigid. The hardest instances aren't random. They're maximally structured.",
+  "num_slides": 4,
+  "slide_duration": 3.75,
+  "total_duration": 15.0
+}

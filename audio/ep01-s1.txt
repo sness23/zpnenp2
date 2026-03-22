@@ -1,0 +1,1 @@
+You have n numbers. Can you pick a subset that adds up to exactly t? Sounds simple. But there are 2-to-the-n possible subsets to check. This problem is NP-complete. Nobody knows a fast algorithm.

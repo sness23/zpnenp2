@@ -1,0 +1,9 @@
+{
+  "episode": 2,
+  "short": 3,
+  "title": "Sum-Product: Can't Hide",
+  "voiceover": "Erdos and Szemeredi proved something stunning. Either the sumset grows, or the product set grows. You cannot have both stay small. The adversary constructing hard instances is trapped.",
+  "num_slides": 4,
+  "slide_duration": 3.75,
+  "total_duration": 15.0
+}

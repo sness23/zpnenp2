@@ -1,0 +1,1 @@
+Three barriers block every known approach to proving P not equal NP. Relativization: oracles can go either way. Natural proofs: generic methods can't work. Algebrization: algebraic tricks aren't enough. Any proof must dodge all three.

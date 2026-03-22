@@ -1,0 +1,9 @@
+{
+  "episode": 2,
+  "short": 1,
+  "title": "Sumsets Always Grow",
+  "voiceover": "When you add two sets in Z mod p, the sumset is always bigger. At least A plus B minus 1 elements. And once a set is bigger than half the prime? The sumset is everything. No hiding.",
+  "num_slides": 4,
+  "slide_duration": 3.75,
+  "total_duration": 15.0
+}

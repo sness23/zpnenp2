@@ -1,0 +1,1 @@
+Build a lattice from your Subset Sum instance. Every solution becomes a short vector. Finding short vectors is a different problem — and sometimes it's easier. Lattice algorithms crack low-density instances.

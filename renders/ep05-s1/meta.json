@@ -1,0 +1,9 @@
+{
+  "episode": 5,
+  "short": 1,
+  "title": "Subset Sum IS a Lattice Problem",
+  "voiceover": "Build a lattice from your Subset Sum instance. Every solution becomes a short vector. Finding short vectors is a different problem \u2014 and sometimes it's easier. Lattice algorithms crack low-density instances.",
+  "num_slides": 4,
+  "slide_duration": 3.75,
+  "total_duration": 15.0
+}

@@ -1,0 +1,1 @@
+This single polynomial encodes every subset sum. Each factor: include or don't. The coefficient of x to the t counts exactly how many subsets hit the target. Polynomial multiplication IS dynamic programming.

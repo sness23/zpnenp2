@@ -1,0 +1,9 @@
+{
+  "episode": 1,
+  "short": 2,
+  "title": "Meet in the Middle",
+  "voiceover": "Split your numbers into two halves. Compute all subset sums of one half, store them in a hash table. For each sum from the other half, check if the complement exists. 2-to-the-n-over-2 instead of 2-to-the-n.",
+  "num_slides": 4,
+  "slide_duration": 3.75,
+  "total_duration": 15.0
+}

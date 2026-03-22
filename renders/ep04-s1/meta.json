@@ -1,0 +1,9 @@
+{
+  "episode": 4,
+  "short": 1,
+  "title": "Davenport Constant = n",
+  "voiceover": "In Z mod n, any n elements must contain a nonempty zero-sum subset. Why? Prefix sums. There are n of them, only n values. Pigeonhole: two collide. Their difference is zero-sum.",
+  "num_slides": 4,
+  "slide_duration": 3.75,
+  "total_duration": 15.0
+}

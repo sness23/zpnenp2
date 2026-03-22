@@ -1,0 +1,9 @@
+{
+  "episode": 1,
+  "short": 1,
+  "title": "What IS Subset Sum?",
+  "voiceover": "You have n numbers. Can you pick a subset that adds up to exactly t? Sounds simple. But there are 2-to-the-n possible subsets to check. This problem is NP-complete. Nobody knows a fast algorithm.",
+  "num_slides": 4,
+  "slide_duration": 3.75,
+  "total_duration": 15.0
+}

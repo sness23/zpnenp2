@@ -1,0 +1,9 @@
+{
+  "episode": 1,
+  "short": 3,
+  "title": "Three Barriers to P\u2260NP",
+  "voiceover": "Three barriers block every known approach to proving P not equal NP. Relativization: oracles can go either way. Natural proofs: generic methods can't work. Algebrization: algebraic tricks aren't enough. Any proof must dodge all three.",
+  "num_slides": 4,
+  "slide_duration": 3.75,
+  "total_duration": 15.0
+}

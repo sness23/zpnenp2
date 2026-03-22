@@ -1,0 +1,9 @@
+{
+  "episode": 3,
+  "short": 2,
+  "title": "The Generating Function",
+  "voiceover": "This single polynomial encodes every subset sum. Each factor: include or don't. The coefficient of x to the t counts exactly how many subsets hit the target. Polynomial multiplication IS dynamic programming.",
+  "num_slides": 4,
+  "slide_duration": 3.75,
+  "total_duration": 15.0
+}

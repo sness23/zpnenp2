@@ -1,0 +1,9 @@
+{
+  "episode": 2,
+  "short": 2,
+  "title": "Freiman's Theorem",
+  "voiceover": "If adding a set to itself doesn't make it much bigger, that's suspicious. Freiman's theorem says the set must be trapped inside a generalized arithmetic progression. Small doubling means hidden structure.",
+  "num_slides": 4,
+  "slide_duration": 3.75,
+  "total_duration": 15.0
+}

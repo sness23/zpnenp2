@@ -1,0 +1,9 @@
+{
+  "episode": 5,
+  "short": 2,
+  "title": "LLL Broke Crypto",
+  "voiceover": "LLL reduces a lattice basis in polynomial time. Finds a vector within 2-to-the-n-over-2 of the shortest. That's enough to break Merkle-Hellman \u2014 the first ever public-key cryptosystem. One algorithm, one broken dream.",
+  "num_slides": 4,
+  "slide_duration": 3.75,
+  "total_duration": 15.0
+}

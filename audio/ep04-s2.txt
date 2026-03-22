@@ -1,0 +1,1 @@
+The inverse Davenport theorem: a maximal zero-sum free sequence must be all copies of a single generator. Incredibly rigid. The hardest instances aren't random. They're maximally structured.

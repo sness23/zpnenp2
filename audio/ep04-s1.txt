@@ -1,0 +1,1 @@
+In Z mod n, any n elements must contain a nonempty zero-sum subset. Why? Prefix sums. There are n of them, only n values. Pigeonhole: two collide. Their difference is zero-sum.
